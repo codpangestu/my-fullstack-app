@@ -1,0 +1,13 @@
+# Laravel
+/server/vendor/
+/server/.env
+/server/storage/logs/*.log
+/server/bootstrap/cache/*.php
+
+# Node
+/client/node_modules/
+/server/node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
